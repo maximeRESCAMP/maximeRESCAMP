@@ -54,7 +54,6 @@ J'ai commencé dans le transport, puis je suis passé au code. Les deux se sont 
     </td>
   </tr>
   <tr>
-
     <td width="38%"><img src="./assets/evenements.png" width="100%" alt="Illustration : Événements d'entreprise"></td>
     <td>
       <h3>Événements d'entreprise</h3>
