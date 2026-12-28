@@ -12,24 +12,9 @@ J'ai commencé dans le transport, puis je suis passé au code. Les deux se sont 
 
 💼 [LinkedIn](https://www.linkedin.com/in/maxime-rescamp) · ✉️ [max.rescamp@gmail.com](mailto:max.rescamp@gmail.com)
 
-## Ce que mon code a changé
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>−70 % de temps de traitement</h3>
-      <p>Un TMS qui compare automatiquement les tarifs de 5 transporteurs.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>+45 % de performance</h3>
-      <p>Des requêtes SQL optimisées et un back-end refactorisé sur les modules critiques.</p>
-    </td>
-  </tr>
-</table>
-
 ## Mon itinéraire
 
-1. 🚚 **Transport** : bachelor Responsable de transport multimodal (2018), puis assistant transport jusqu'en 2022
+1. 🚚 **Transport** : bachelor Responsable de transport multimodal (2018), puis différentes expériences dans ce domaine
 2. 🎓 **Reconversion** : Développeur Web et Web Mobile (bac+2, 2023), puis Concepteur Développeur d'Applications (bac+4, 2024)
 3. 💼 **En entreprise** : un stage en 2023, puis développeur full-stack en alternance et en CDD, de septembre 2023 à octobre 2025
 4. 🚀 **Depuis novembre 2025** : projets personnels avec Symfony, API Platform, Docker et PHPUnit
