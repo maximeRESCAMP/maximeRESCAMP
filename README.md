@@ -123,7 +123,7 @@ J'ai commencé dans le transport, puis je suis passé au code. Les deux se sont 
 
 ## En dehors du code
 
-🥾 Randonnée · 🚵 VTT · 🧁 Pâtisserie · 📚 Mangas
+🚵 VTT · 🧁 Pâtisserie · 📚 Mangas
 
 ## Me contacter
 
