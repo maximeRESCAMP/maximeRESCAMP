@@ -53,6 +53,7 @@ J'ai commencé dans le transport, puis je suis passé au code. Les deux se sont 
       <p><sub><strong>Symfony 7 · MySQL · Bootstrap · PHPUnit</strong></sub></p>
     </td>
   </tr>
+  <tr>
 
     <td width="38%"><img src="./assets/evenements.png" width="100%" alt="Illustration : Événements d'entreprise"></td>
     <td>
