@@ -53,23 +53,7 @@ J'ai commencé dans le transport, puis je suis passé au code. Les deux se sont 
       <p><sub><strong>Symfony 7 · MySQL · Bootstrap · PHPUnit</strong></sub></p>
     </td>
   </tr>
-  <tr>
-    <td width="38%"><a href="https://github.com/maximeRESCAMP/symfony-todo-list"><img src="./assets/todo-list.png" width="100%" alt="Code de Todo List"></a></td>
-    <td>
-      <h3><a href="https://github.com/maximeRESCAMP/symfony-todo-list">Todo List</a></h3>
-      <p>Gestionnaire de tâches avec inscription et connexion. Un voter Symfony garantit que chacun n'accède qu'à ses propres tâches.</p>
-      <p><sub><strong>Symfony 8 · PHP 8.4 · MySQL · Twig</strong></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="38%"><a href="https://github.com/maximeRESCAMP/generatebuilder-php"><img src="./assets/query-builder.png" width="100%" alt="Code de Query Builder"></a></td>
-    <td>
-      <h3><a href="https://github.com/maximeRESCAMP/generatebuilder-php">Query Builder</a></h3>
-      <p>Constructeur de requêtes SQL écrit en PHP sans framework : filtres, tri, pagination et comptage, avec ses tests PHPUnit.</p>
-      <p><sub><strong>PHP · PDO · PHPUnit</strong></sub></p>
-    </td>
-  </tr>
-  <tr>
+
     <td width="38%"><img src="./assets/evenements.png" width="100%" alt="Illustration : Événements d'entreprise"></td>
     <td>
       <h3>Événements d'entreprise</h3>
